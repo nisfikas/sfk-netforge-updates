@@ -4,12 +4,12 @@
         <title>SFK IPtools</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Mon, 14 Dec 2026 11:06:02 +0200</pubDate>
+            <pubDate>Mon, 14 Dec 2026 11:52:17 +0200</pubDate>
             <link>https://github.com/nisfikas/sfk-netforge-updates</link>
-            <sparkle:version>981</sparkle:version>
-            <sparkle:shortVersionString>0.1.0-beta.11</sparkle:shortVersionString>
+            <sparkle:version>995</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/nisfikas/sfk-netforge-updates/releases/download/v0.1.0-beta.11/SFK-IPtools-0.1.0-beta.11.dmg" length="33100391" type="application/octet-stream" sparkle:edSignature="OeD0mcBAXMJHvSnDIWjwqOthtoS0NQBA85Iej9wt1xFj+b3jvDENUwx212G2/wwKZIR6qkSMW0l0M6GWMNZpBw=="/>
+            <enclosure url="https://github.com/nisfikas/sfk-netforge-updates/releases/download/v0.1.0-beta.12/SFK-IPtools-0.1.0-beta.12.dmg" length="33129358" type="application/octet-stream" sparkle:edSignature="T3JumAoaLIiMZYrJoy8z98AC4bGubUXioTnty9M5ATbgRU5HluMvAvsk2wMiq391K424WqGUN9FjtkG8eONxBQ=="/>
         </item>
     </channel>
 </rss>
