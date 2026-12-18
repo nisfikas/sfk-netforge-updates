@@ -1,1 +1,14 @@
-{"version": "0.1.0-beta.17", "url": "https://github.com/nisfikas/sfk-netforge-updates/releases/tag/v0.1.0-beta.17"}
+{
+  "version": "0.1.0-beta.18",
+  "url": "https://github.com/nisfikas/sfk-netforge-updates/releases/tag/v0.1.0-beta.18",
+  "installer": {
+    "url": "https://github.com/nisfikas/sfk-netforge-updates/releases/download/v0.1.0-beta.18/SFK-IPtools-Setup-0.1.0-beta.18.exe",
+    "size": 11057405,
+    "ed25519": "NEqXOVuJKmdZcTNbxrL0aexMgtLqJuBIDbJ9TVk2By5vIUtVAviCuKtQm5p1xI5KCJ6JXx8B8CS6jW8Vn9tPCw=="
+  },
+  "portable": {
+    "url": "https://github.com/nisfikas/sfk-netforge-updates/releases/download/v0.1.0-beta.18/SFK-IPtools-0.1.0-beta.18.exe",
+    "size": 48160739,
+    "ed25519": "AravIyO5MiYQuxtjC8hRwK7aH1rV7/4uz9y+qSTqEB2aHtBne/vBvtd6H4/7OJKhzqJDZyg7n4stmir7TVi5BA=="
+  }
+}
